@@ -1,0 +1,44 @@
+[
+  {
+    "id": "001",
+    "name": "sensor-A",
+    "value": 42.5,
+    "status": "ACTIVE",
+    "timestamp": "2026-06-12T09:00:00"
+  },
+  {
+    "id": "002",
+    "name": "sensor-B",
+    "value": 87.3,
+    "status": "ACTIVE",
+    "timestamp": "2026-06-12T09:01:00"
+  },
+  {
+    "id": "003",
+    "name": "sensor-C",
+    "value": 0.0,
+    "status": "INACTIVE",
+    "timestamp": "2026-06-12T08:55:00"
+  },
+  {
+    "id": "004",
+    "name": "sensor-D",
+    "value": -1.0,
+    "status": "ERROR",
+    "timestamp": "2026-06-12T09:02:30"
+  },
+  {
+    "id": "005",
+    "name": "sensor-E",
+    "value": 55.0,
+    "status": "ACTIVE",
+    "timestamp": "2026-06-12T09:03:00"
+  },
+  {
+    "id": "006",
+    "name": "sensor-F",
+    "value": 12.1,
+    "status": "INACTIVE",
+    "timestamp": "2026-06-12T08:50:00"
+  }
+]
